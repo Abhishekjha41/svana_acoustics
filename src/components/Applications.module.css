@@ -1,0 +1,72 @@
+.applicationsSection {
+  background: var(--bg-ocean);
+  position: relative;
+  z-index: 4;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  margin-top: 3rem;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  min-height: 300px;
+  display: flex;
+  align-items: flex-end;
+  padding: 2rem;
+  border: 1px solid var(--glass-border);
+}
+
+.cardBackground {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(0deg, rgba(5,11,20,0.9) 0%, rgba(5,11,20,0.2) 100%), var(--bg-ocean-light);
+  transition: transform 0.6s ease;
+  z-index: 0;
+}
+
+.card:hover .cardBackground {
+  transform: scale(1.05);
+  background: linear-gradient(0deg, rgba(5,11,20,1) 0%, rgba(5,11,20,0.3) 100%), var(--primary-cyan-dim);
+}
+
+.cardContent {
+  position: relative;
+  z-index: 10;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+}
+
+.card:hover .cardContent {
+  transform: translateY(0);
+}
+
+.cardTitle {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: white;
+  margin-bottom: 0.5rem;
+}
+
+.cardDesc {
+  color: var(--text-muted);
+  font-size: 1rem;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  line-height: 1.5;
+}
+
+.card:hover .cardDesc {
+  opacity: 1;
+}

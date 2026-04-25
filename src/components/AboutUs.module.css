@@ -1,0 +1,99 @@
+.aboutSection {
+  background: var(--bg-ocean-light);
+  border-top: 1px solid var(--glass-border);
+  position: relative;
+  overflow: hidden;
+}
+
+.aboutGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .aboutGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.content h2 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.mission {
+  font-size: 1.25rem;
+  color: white;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  border-left: 4px solid var(--primary-cyan);
+  padding-left: 1.5rem;
+}
+
+.description {
+  color: var(--text-muted);
+  line-height: 1.7;
+  font-size: 1.125rem;
+  margin-bottom: 3rem;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.statItem {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.statItem:hover {
+  transform: translateY(-5px);
+  border-color: var(--primary-cyan);
+  box-shadow: 0 5px 20px rgba(0, 240, 255, 0.1);
+}
+
+.statValue {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--primary-cyan);
+  margin-bottom: 0.5rem;
+}
+
+.statLabel {
+  color: var(--text-main);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.visualSide {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  min-height: 400px;
+  background: var(--bg-ocean-mid);
+  border: 1px solid var(--glass-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.glowOrb {
+  width: 200px;
+  height: 200px;
+  background: var(--primary-cyan);
+  filter: blur(100px);
+  opacity: 0.4;
+  border-radius: 50%;
+  animation: pulseGlow 4s infinite alternate;
+}

@@ -1,0 +1,114 @@
+.productsSection {
+  background-color: var(--bg-ocean);
+  position: relative;
+  z-index: 5;
+}
+
+.productCard {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 24px;
+  overflow: hidden;
+  margin-bottom: 4rem;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.4s ease;
+}
+
+@media (min-width: 992px) {
+  .productCard {
+    flex-direction: row;
+    align-items: center;
+  }
+  
+  .productCard.reverse {
+    flex-direction: row-reverse;
+  }
+}
+
+.productImage {
+  flex: 1;
+  min-height: 350px;
+  background: radial-gradient(circle at center, var(--bg-ocean-light) 0%, var(--bg-ocean-mid) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.productImage::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  box-shadow: inset 0 0 50px rgba(0,0,0,0.6);
+  pointer-events: none;
+}
+
+.mockImg {
+  width: 50%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--bg-ocean-light), var(--primary-cyan-dim));
+  border: 1px solid var(--primary-cyan);
+  box-shadow: 0 0 30px var(--primary-cyan-dim);
+  animation: floatY 6s ease-in-out infinite;
+}
+
+.productContent {
+  flex: 1;
+  padding: 3rem;
+}
+
+.productCategory {
+  color: var(--primary-cyan);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+}
+
+.productTitle {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.productDesc {
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+  font-size: 1.125rem;
+}
+
+.specsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.specItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.specLabel {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+}
+
+.specValue {
+  color: white;
+  font-weight: 600;
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+}
+
+.expandable {
+  margin-top: 2rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--glass-border);
+  overflow: hidden;
+}
